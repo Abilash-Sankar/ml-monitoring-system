@@ -21,7 +21,7 @@ Start the API in one terminal:
 ```powershell
 cd backend
 python -m uvicorn main:app --reload
-```
+``
 
 Start the frontend in another terminal:
 
